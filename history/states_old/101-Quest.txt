@@ -1,0 +1,16 @@
+state={
+	id=101
+	name="STATE_101"
+
+	history={
+		owner = HAI
+		add_core_of = HAI
+	}
+	provinces={
+		2354 10190 5495 2987 10198 2261 4603
+	}
+	manpower=4029705
+	state_category = rural
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

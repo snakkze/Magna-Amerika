@@ -1,0 +1,280 @@
+Northern Alabama
+Central Alabama
+Birmingham Central
+Black Belt
+Lower Alabama
+Colorado Plateau
+Transition Zone
+Crowleys Ridge
+Arkansas River Valley
+Gulf Coastal Plains
+Ouachita Mountains
+Alluvial Plain
+Bay Area
+Central Region
+Inland Deserts Region
+South Coast
+North Central
+Northwest Colorado
+Northeastern Plains
+Southeastern Plains
+Baja Colorado
+Southwest Colorado
+Western Slope
+High Country
+North Front Range
+Hartford River Valley
+New Haven
+Mystic Country
+Litchfield Hills
+Newcastle
+Kent
+Pandhandle
+Northeast
+East Central
+West Central
+Calusa
+Gulf Stream
+Gold Coast
+Southeast
+Historic High Country
+Georgia Mountains
+Classic Couth
+Plantation Trace
+Gerogias Coast
+Magnolia Midlands
+Presidential Pathways
+Historical Heartland
+Panhandle
+Clearwater
+Salmon
+Southwest
+Magic Valley
+Upper Snake
+Northwest
+Kishwaukee
+Cook
+Three Rivers
+Corn Belt
+Starved Rock
+Blackhawk
+Western
+Illinois Valley
+Two Rivers
+Abe Lincoln
+Shawnee
+Egyptian
+Wabash Valley
+Southwestern
+Kaskaskia
+DA Region
+Northern Indiana
+Wabash Valley
+Southern Indiana
+Metropolitan Area
+Northwest
+Iowa Lakes
+North Central
+Northeast
+Dubuque Area
+Hawkeye
+Southwest
+Central
+Southeast
+Cedar Rapids
+High Plains
+Red Hills
+Glaciated Region
+Osage Cuestas
+Flint Hills
+Jackson Purchase
+Eastern Coal Fields
+Bluegrass Region
+Western Coal Fields
+New Orleans
+Houma Thibodaux
+Florida Parishes
+Baton Rogue
+Lafayette
+Lake Charles
+Alexandria
+Monroe
+Aroonstook Region
+Maine Highlands
+Acadia
+Moose River Valley
+Western
+Midcoast
+Western Region
+Capital Region
+Central Region
+Southern Region
+Berkshire
+Pioneer Valley
+Central
+Northeast
+Greater Boston Area
+Upper Peninsula
+Northern
+Southwest
+Metro Area
+Downstate
+Northwest
+Iron Range
+Central
+Metro
+Southeast
+North Mississippi
+Delta Region
+Golen Triangle
+East Central
+Capital Region
+Southwest
+Coast
+Northwest
+Northeast
+Greater Kansas City
+Central
+Mid Missouri
+Greater St Louis Region
+South Central
+Bootheel
+Southwest
+Southern
+Glacier Country
+Yellowstone Country
+Missouri River Country
+Custer Country
+Russell Country
+Wild West Frontier
+Great Plains Gateway
+Lewis and Clark Trailheads
+Good Life Gateway
+Heartland Hub
+Pioneer Prairie
+Northern Sierra
+Central
+Southern
+North Country
+Upper Valley
+Monadnok
+Sea Coast
+Lakes
+Skyland Region
+Gateway Region
+Delaware River Region
+Shore Region
+Atlantic City
+Northwest
+North Central
+Northeast
+Central
+Southwest
+Western New York
+Finger Lakes
+Southern Tier
+Central New York
+North Country
+Mohawk Valley
+Capital District
+Hudson Valley
+Mountains
+Charlotte
+Triad
+Triangle
+Southeast
+Sandhills
+Outer Banks
+Turtle Mountains
+Badlands
+Lake and Gardens
+Western
+Red River Valley
+Western Ohio
+Erie Shores
+Western Reserve
+Southwest
+South
+Appalachia
+North Central
+Red Carpet Country
+Green Country
+Choctaw Country
+Chickasaw Country
+Great Plains Country
+Coast
+Williomete
+Eastern Oregon
+Southern Oregon
+Greater Portland Area
+The Gorge
+Lakes Region
+Pennsylvania Wilds
+Poconos
+Lehigh Valley
+Philly
+Coal Region
+Dutch Country
+Susquehanna Valley
+Pittsburgh
+Providence
+Kent
+Washington
+Upstate
+Midlands
+Low Country
+Black Hills
+Great Lakes
+Glacial Prairies
+Memphis Area
+Jackson
+Tri Cities
+Knoxville
+South Central
+Nashville Region
+Upper Cumberland
+Panhandle Plains
+Hill Country
+South Texas Plains
+Gulf Coast
+Piney Woods
+Big Bend Country
+Northern Utah
+Salt Lake Metro
+Northeastern
+Southern
+Northwest
+Northeast Kingdom
+Central
+South Central
+Northern
+Valley
+Central
+Eastern
+Hamtpon Roads
+Southwest
+West Central
+Olympic Region
+Northeast Region
+Northwest Region
+Pacific Cascade
+South Puget Sound
+Northern Panhandle
+Eastern Panhandle
+Potomac Highlands
+Mountaineer Country
+New River Valley
+Hatfield-McCoy Mountain
+Mountain Lakes
+Metro Valley
+Northern
+Western
+Eastern
+Driftless
+South Central
+Southeastern
+Northwest
+Southweast
+Southeast
+Central
+Northeast

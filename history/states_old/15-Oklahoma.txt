@@ -1,0 +1,16 @@
+state={
+	id=15
+	name="STATE_15"
+
+	history={
+		owner = USA
+		add_core_of = USA
+	}
+	provinces={
+		4920 9005 2234 8985 2383 4143 9023 3858 3502 9025 9038 9049 1963 9072 1262 6363 3795 5889 4229 9097 6577 1334 1388 9105 4998 2430 9132 5430 2589 9161 2221 3892 5683 9181 9158 3331 9188 9193 415 6571
+	}
+	manpower=763193
+	state_category = city
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

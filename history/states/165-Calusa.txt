@@ -1,0 +1,22 @@
+state={
+    id=165
+    name="STATE_165"
+
+    history={
+        buildings = {
+            infrastructure = 5
+            industrial_complex = 10
+            arms_factory = 7
+            air_base = 5
+        }
+        owner = USA
+        add_core_of = USA
+    }
+    provinces={
+        1098 1063 1980 9919 9914 9918 6717 13078 5664 9929 9926 6288 9927 9931 9934 9935 5340 6387 9940 6113 9950
+    }
+    manpower=2648923
+    state_category = large_city
+    buildings_max_level_factor=1.000
+    local_supplies=0.000
+}

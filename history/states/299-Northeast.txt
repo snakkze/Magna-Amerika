@@ -1,0 +1,21 @@
+state={
+    id=299
+    name="STATE_299"
+
+    history={
+        buildings = {
+            infrastructure = 3
+            industrial_complex = 7
+            arms_factory = 5
+        }
+        owner = USA
+        add_core_of = USA
+    }
+    provinces={
+        503 1936 4912 4085 4134 1197 8932 3584 2005 3656 4792 4886 1754 3171 1531 9102 371 9147 9153
+    }
+    manpower=23212
+    state_category = rural
+    buildings_max_level_factor=1.000
+    local_supplies=0.000
+}

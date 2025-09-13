@@ -1,0 +1,21 @@
+state={
+	id=56
+	name="STATE_56"
+
+	history={
+        buildings = {
+            infrastructure = 4
+            industrial_complex = 10
+            arms_factory = 8
+        }
+		owner = MEX
+		add_core_of = MEX
+	}
+	provinces={
+		10022 10078 71 1429 9970 1288 4924 567 4538 1857 4190 2795 2611 10027 10023 4370 1302 9996 4072 1593 5070 3028 3052 2840 10025 2610 1457 10034 1939 4874 10029 124 10040 3809 5015 10050 2959 10055 6340 1013 6421 10049 10056 6530 3705 10062 6020 1909 3329 1530 10075 2924 5727
+	}
+	manpower=5784442
+	state_category = rural
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

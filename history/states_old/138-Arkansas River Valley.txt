@@ -1,0 +1,16 @@
+state={
+    id=138
+    name="STATE_138"
+
+    history={
+        owner = USA
+        add_core_of = USA
+    }
+    provinces={
+        5526 9060 9076 5638 5639 9056 655 9077 1108 9127 5580 5997 3500 9138 9156 9134 9151 9162 1580 1804 9170 5533 3589 9236 6110
+    }
+    manpower=526901
+    state_category = city
+    buildings_max_level_factor=1.000
+    local_supplies=0.000
+}

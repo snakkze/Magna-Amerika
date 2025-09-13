@@ -1,0 +1,16 @@
+state={
+    id=164
+    name="STATE_164"
+
+    history={
+        owner = USA
+        add_core_of = USA
+    }
+    provinces={
+        1927 9824 9849 2184 9856 4345 9860 9861 6501 9868 9866 2986 9872 6034 9874 9884 9883 5657 9882 1935 1819 9886 9889 2808 9891 9897 9900 9898 6302 9902 9903 9906 6236 9907 4831
+    }
+    manpower=2903325
+    state_category = metropolis
+    buildings_max_level_factor=1.000
+    local_supplies=0.000
+}

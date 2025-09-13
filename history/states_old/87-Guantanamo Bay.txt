@@ -1,0 +1,16 @@
+state={
+	id=87
+	name="STATE_87"
+
+	history={
+		owner = USA
+		add_core_of = USA
+	}
+	provinces={
+		13095 13096
+	}
+	manpower=780
+	state_category = rural
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

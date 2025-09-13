@@ -1,0 +1,16 @@
+state={
+	id=19
+	name="STATE_19"
+
+	history={
+		owner = USA
+		add_core_of = USA
+	}
+	provinces={
+		575 3182 5033 7567 204 4545 3506 7574 7594 369 2066 6764 1085 7600 3453 7625 4908 6028 7655 2021 3958 7690 7750 149 7731 1193 7743 7759 4808 7769
+	}
+	manpower=857477
+	state_category = large_town
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

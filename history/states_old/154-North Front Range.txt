@@ -1,0 +1,16 @@
+state={
+    id=154
+    name="STATE_154"
+
+    history={
+        owner = USA
+        add_core_of = USA
+    }
+    provinces={
+        1501 1426 8225 2309 1850 5890 8351 2747 8373 2218 8398
+    }
+    manpower=896268
+    state_category = metropolis
+    buildings_max_level_factor=1.000
+    local_supplies=0.000
+}

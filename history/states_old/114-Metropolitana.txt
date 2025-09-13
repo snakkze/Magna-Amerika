@@ -1,0 +1,16 @@
+state={
+	id=114
+	name="STATE_114"
+
+	history={
+		owner = DOM
+		add_core_of = DOM
+	}
+	provinces={
+		338 1646 10173
+	}
+	manpower=3798698 
+	state_category = rural
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

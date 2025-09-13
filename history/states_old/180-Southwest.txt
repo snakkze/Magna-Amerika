@@ -1,0 +1,16 @@
+state={
+    id=180
+    name="STATE_180"
+
+    history={
+        owner = USA
+        add_core_of = USA
+    }
+    provinces={
+        2491 955 1200 3140 7425 3982 7424 419 6318 1789 5796 6380 5870 892 7518 4632 6776 1432 6257 7617 1951 1550 167 5899
+    }
+    manpower=285416
+    state_category = large_town
+    buildings_max_level_factor=1.000
+    local_supplies=0.000
+}

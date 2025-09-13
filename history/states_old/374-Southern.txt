@@ -1,0 +1,16 @@
+state={
+    id=374
+    name="STATE_374"
+
+    history={
+        owner = USA
+        add_core_of = USA
+    }
+    provinces={
+        8436 8407 626 1920 282 1600 8545 1775 1484 4647 2313 8559 2170 3139 1564 13034 1924 303 1152 8640 6076 738 4491 1186 13036 8695
+    }
+    manpower=507384
+    state_category = rural
+    buildings_max_level_factor=1.000
+    local_supplies=0.000
+}

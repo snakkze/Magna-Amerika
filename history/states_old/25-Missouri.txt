@@ -1,0 +1,16 @@
+state={
+	id=25
+	name="STATE_25"
+
+	history={
+		owner = USA
+		add_core_of = USA
+	}
+	provinces={
+		8698 8705 8688 5622 5445 8742 5459 8730 8759 2051 8790 3034 5933
+	}
+	manpower=468758
+	state_category = large_town
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

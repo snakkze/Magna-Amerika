@@ -1,0 +1,21 @@
+state={
+	id=18
+	name="STATE_18"
+
+	history={
+        buildings = {
+            infrastructure = 4
+            industrial_complex = 7
+            arms_factory = 5
+        }
+		owner = USA
+		add_core_of = USA
+	}
+	provinces={
+		5167 3246 6472 5376 5292 3764 1994 4944 5461 3497 4420 5466 3432 251 5041 977
+	}
+	manpower=142682
+	state_category = large_town
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

@@ -1,0 +1,16 @@
+state={
+	id=8
+	name="STATE_8"
+
+	history={
+		owner = USA
+		add_core_of = USA
+	}
+	provinces={
+		2283 7523 3386 778 3846 4289 2642 2925 3067 333 736 4968 62 5480 4832 150 2244
+	}
+	manpower=99879
+	state_category = town
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

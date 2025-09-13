@@ -1,0 +1,16 @@
+state={
+	id=70
+	name="STATE_70"
+
+	history={
+		owner = MEX
+		add_core_of = MEX
+	}
+	provinces={
+		2225 3440 6321 5255 10205 4133
+	}
+	manpower=1857985
+	state_category = rural
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

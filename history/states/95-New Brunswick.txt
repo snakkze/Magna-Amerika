@@ -1,0 +1,21 @@
+state={
+	id=95
+	name="STATE_95"
+
+	history={
+        buildings = {
+            infrastructure = 1
+            industrial_complex = 2
+            arms_factory = 1
+        }
+		owner = CAN
+		add_core_of = CAN
+	}
+	provinces={
+		10339 10342 7107 56 5422 2588 375 2187 7119 5283 4263 7129 952 193 7128 3122 801 7142 7149 2467 526 4653 6138 1061 2500 2347 1871 2057 5081 4935 7176 3222 5091 7188 7232 6482 4551 1894 7201 3731 5171 3887 7216 4759 7227 3012 7235 2710 7241 7259 3661
+	}
+	manpower=775610
+	state_category = rural
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

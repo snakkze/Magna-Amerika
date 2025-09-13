@@ -1,0 +1,21 @@
+state={
+    id=350
+    name="STATE_350"
+
+    history={
+        buildings = {
+            infrastructure = 5
+            industrial_complex = 5
+            arms_factory = 4
+        }
+        owner = USA
+        add_core_of = USA
+    }
+    provinces={
+        1339
+    }
+    manpower=274801
+    state_category = metropolis
+    buildings_max_level_factor=1.000
+    local_supplies=0.000
+}

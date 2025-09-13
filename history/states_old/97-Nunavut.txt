@@ -1,0 +1,16 @@
+state={
+	id=97
+	name="STATE_97"
+
+	history={
+		owner = CAN
+		add_core_of = CAN
+	}
+	provinces={
+		10240 10250 10253 10254 10257 755 10258 10260 10265
+	}
+	manpower=3572
+	state_category = rural
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

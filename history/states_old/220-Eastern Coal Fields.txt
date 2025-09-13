@@ -1,0 +1,16 @@
+state={
+    id=220
+    name="STATE_220"
+
+    history={
+        owner = USA
+        add_core_of = USA
+    }
+    provinces={
+        606 5213 8503 5736 8534 3200 8549 2926 6700 8582 1465 1660 3123 1124 8629 588 824 6674 8649 8660 6183 8659 8671 5233 4785 5626 6703 8715 8731 232 8744 5151 8765 4088 8779 5325 8785 4410 2055
+    }
+    manpower=883290
+    state_category = city
+    buildings_max_level_factor=1.000
+    local_supplies=0.000
+}

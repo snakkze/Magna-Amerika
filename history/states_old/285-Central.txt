@@ -1,0 +1,16 @@
+state={
+    id=285
+    name="STATE_285"
+
+    history={
+        owner = USA
+        add_core_of = USA
+    }
+    provinces={
+        2797 1740 1207 4686 6155 8319 1930 4371 3886 1423 6446 8382 6445 255 219 8448 6806 4770 954 5981 8473 2211 992 1192 3000 114 8563 155 8603 8602 1581
+    }
+    manpower=516756
+    state_category = rural
+    buildings_max_level_factor=1.000
+    local_supplies=0.000
+}

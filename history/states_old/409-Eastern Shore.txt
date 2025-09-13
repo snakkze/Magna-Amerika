@@ -1,0 +1,16 @@
+state={
+    id=409 # Virgian Delmarva
+    name="STATE_409"
+
+    history={
+        owner = USA
+        add_core_of = USA
+    }
+    provinces={
+        8411 6123 5431 8486 8505 8533
+    }
+    manpower=838475
+    state_category = large_town
+    buildings_max_level_factor=1.000
+    local_supplies=0.000
+}

@@ -1,0 +1,16 @@
+state={
+	id=71
+	name="STATE_71"
+
+	history={
+		owner = CUB
+		add_core_of = CUB
+	}
+	provinces={
+		10133 10119 967 4089 2587 380 5509 5345 2620 6199 3870
+	}
+	manpower=191081
+	state_category = rural
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

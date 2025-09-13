@@ -1,0 +1,16 @@
+state={
+    id=224
+    name="STATE_224"
+
+    history={
+        owner = USA
+        add_core_of = USA
+    }
+    provinces={
+        10413 9800 2822 9827 2702 6185 2908 3278 9858
+    }
+    manpower=542558
+    state_category = city
+    buildings_max_level_factor=1.000
+    local_supplies=0.000
+}

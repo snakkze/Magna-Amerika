@@ -1,0 +1,21 @@
+state={
+	id=84
+	name="STATE_84"
+
+	history={
+        buildings = {
+            infrastructure = 2
+            industrial_complex = 2
+            arms_factory = 1
+        }
+		owner = CUB
+		add_core_of = CUB
+	}
+	provinces={
+		1611 10164 5544 5333 762 10149
+	}
+	manpower=1043202
+	state_category = rural
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

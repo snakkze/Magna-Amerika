@@ -1,0 +1,16 @@
+state={
+    id=232
+    name="STATE_232"
+
+    history={
+        owner = USA
+        add_core_of = USA
+    }
+    provinces={
+        2501 2030 4129 12966 7251 12972 363 5974 2632 4630 1561 4749 3674
+    }
+    manpower=182380
+    state_category = large_town
+    buildings_max_level_factor=1.000
+    local_supplies=0.000
+}

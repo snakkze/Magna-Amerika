@@ -1,0 +1,16 @@
+state={
+    id=255
+    name="STATE_255"
+
+    history={
+        owner = USA
+        add_core_of = USA
+    }
+    provinces={
+        3155 3753 1843 6360 7606 5519 4691 5514 1428 6092 5027 7673 7664 2938 3505 2609 3750 3027 7697 4820 7704 7749 4444 7717 4376 7745 7748 7744 4598 1447 7721 3533
+    }
+    manpower=990293
+    state_category = city
+    buildings_max_level_factor=1.000
+    local_supplies=0.000
+}

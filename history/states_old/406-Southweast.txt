@@ -1,0 +1,16 @@
+state={
+    id=406
+    name="STATE_406"
+
+    history={
+        owner = USA
+        add_core_of = USA
+    }
+    provinces={
+        647 6442 714 1276 2176 5797 151 3504 3609 118 7898 3996 4570 6292 2443 3156 7947 4542 428 4669 5460 13028 5372
+    }
+    manpower=110735
+    state_category = large_town
+    buildings_max_level_factor=1.000
+    local_supplies=0.000
+}

@@ -1,0 +1,16 @@
+state={
+	id=119
+	name="STATE_119"
+
+	history={
+		owner = BAH
+		add_core_of = BAH
+	}
+	provinces={
+		10415
+	}
+	manpower=6
+	state_category = small_island
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

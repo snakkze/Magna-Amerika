@@ -1,0 +1,22 @@
+state={
+    id=292
+    name="STATE_292"
+
+    history={
+        buildings = {
+            infrastructure = 5
+            industrial_complex = 7
+            arms_factory = 5
+            air_base = 5
+        }
+        owner = USA
+        add_core_of = USA
+    }
+    provinces={
+        3513 7844 7836 7852 1014 7914 876 7919 6365
+    }
+    manpower=1523438
+    state_category = metropolis
+    buildings_max_level_factor=1.000
+    local_supplies=0.000
+}

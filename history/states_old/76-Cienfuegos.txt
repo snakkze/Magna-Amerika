@@ -1,0 +1,16 @@
+state={
+	id=76
+	name="STATE_76"
+
+	history={
+		owner = CUB
+		add_core_of = CUB
+	}
+	provinces={
+		2328 4012 1330
+	}
+	manpower=178386
+	state_category = rural
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

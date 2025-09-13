@@ -1,0 +1,22 @@
+state={
+	id=33
+	name="STATE_33"
+
+	history={
+        buildings = {
+            infrastructure = 5
+            industrial_complex = 8
+            arms_factory = 6
+            air_base = 5
+        }
+		owner = USA
+		add_core_of = USA
+	}
+	provinces={
+		5361 3946 8971 4308 8969 8999 6723 2041 3778 4741 1436 6382 9047 4599 9085 9081
+	}
+	manpower=1193814
+	state_category = city
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

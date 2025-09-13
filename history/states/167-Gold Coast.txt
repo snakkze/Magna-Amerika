@@ -1,0 +1,22 @@
+state={
+    id=167
+    name="STATE_167"
+
+    history={
+        buildings = {
+            infrastructure = 5
+            industrial_complex = 7
+            arms_factory = 5
+            air_base = 5
+        }
+        owner = USA
+        add_core_of = USA
+    }
+    provinces={
+        9964 5907 4488 9973 3113
+    }
+    manpower=3304598
+    state_category = megalopolis
+    buildings_max_level_factor=1.000
+    local_supplies=0.000
+}

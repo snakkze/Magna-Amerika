@@ -1,0 +1,16 @@
+state={
+    id=301
+    name="STATE_301"
+
+    history={
+        owner = USA
+        add_core_of = USA
+    }
+    provinces={
+        6158 2885 5934 267 3853 2581 2507 101 4552 6615 2902 511 9329 9326 1887 4193 3904 9400 1922 9422 1191 3179 4587 9476 182 3263 9452 9460 2915 6642 2499 4135 5598
+    }
+    manpower=33176
+    state_category = large_town
+    buildings_max_level_factor=1.000
+    local_supplies=0.000
+}

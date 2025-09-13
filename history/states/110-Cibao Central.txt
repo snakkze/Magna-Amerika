@@ -1,0 +1,21 @@
+state={
+	id=110
+	name="STATE_110"
+
+	history={
+        buildings = {
+            infrastructure = 1
+            industrial_complex = 2
+            arms_factory = 1
+        }
+		owner = DOM
+		add_core_of = DOM
+	}
+	provinces={
+		4511 5803 10143 4341 3574 6342
+	}
+	manpower=800908 
+	state_category = rural
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

@@ -1,0 +1,22 @@
+state={
+    id=360
+    name="STATE_360"
+
+    history={
+        buildings = {
+            infrastructure = 5
+            industrial_complex = 7
+            arms_factory = 5
+            air_base = 5
+        }
+        owner = USA
+        add_core_of = USA
+    }
+    provinces={
+        8783 8792 5342 8819 5322 6044 8839 3389 3160 8840 8861
+    }
+    manpower=1268949
+    state_category = city
+    buildings_max_level_factor=1.000
+    local_supplies=0.000
+}

@@ -1,0 +1,16 @@
+state={
+	id=23
+	name="STATE_23"
+
+	history={
+		owner = USA
+		add_core_of = USA
+	}
+	provinces={
+		5698 9945 6831 3276 9949 5542 6214 9954 9959 6181 9958 10422 9966 4034 4797 10423 9972 3023 6406 9978 4481
+	}
+	manpower=2622696 # Florida Man
+	state_category = large_city
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

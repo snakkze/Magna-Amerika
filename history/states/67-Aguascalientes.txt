@@ -1,0 +1,21 @@
+state={
+	id=67
+	name="STATE_67"
+
+	history={
+        buildings = {
+            infrastructure = 2
+            industrial_complex = 3
+            arms_factory = 2
+        }
+		owner = MEX
+		add_core_of = MEX
+	}
+	provinces={
+		2134 3127 1437 6726 1759 6179 652 1506
+	}
+	manpower=1425607
+	state_category = rural
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

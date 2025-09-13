@@ -1,0 +1,16 @@
+state={
+    id=317
+    name="STATE_317"
+
+    history={
+        owner = USA
+        add_core_of = USA
+    }
+    provinces={
+        7249 815 7244
+    }
+    manpower=137699
+    state_category = large_town
+    buildings_max_level_factor=1.000
+    local_supplies=0.000
+}

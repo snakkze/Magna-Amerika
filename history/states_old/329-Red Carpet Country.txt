@@ -1,0 +1,16 @@
+state={
+    id=329
+    name="STATE_329"
+
+    history={
+        owner = USA
+        add_core_of = USA
+    }
+    provinces={
+        5363 1403 2178 2518 1798 379 430 4103 1638 4649 8856 3678 426 5444 1321 2523 3037 8927 8945 838 2943 6205 3400 5634 2839 1462
+    }
+    manpower=632771
+    state_category = large_town
+    buildings_max_level_factor=1.000
+    local_supplies=0.000
+}
