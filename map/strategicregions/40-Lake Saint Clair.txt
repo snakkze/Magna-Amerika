@@ -1,0 +1,10 @@
+strategic_region={
+	id=40
+	name="STRATEGICREGION_40"
+	provinces={
+		12756 
+	}
+	naval_terrain=water_shallow_sea
+	weather={
+	}
+}

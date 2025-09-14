@@ -6,7 +6,7 @@ state={
         buildings = {
             infrastructure = 4
             industrial_complex = 10
-            arms_factory = 8
+            arms_factory = 2
         }
 		owner = MEX
 		add_core_of = MEX

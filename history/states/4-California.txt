@@ -5,9 +5,8 @@ state={
 	history={
         buildings = {
             infrastructure = 5
-            industrial_complex = 20
-            arms_factory = 14
-            air_base = 5
+            industrial_complex = 9
+            arms_factory = 4
         }
 		owner = USA
 		add_core_of = USA
