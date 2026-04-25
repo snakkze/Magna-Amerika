@@ -3,7 +3,8 @@ state={
     name="STATE_401"
 
     history={
-        buildings = {
+	victory_points = { 494 10 }
+	buildings = {
             infrastructure = 4
             industrial_complex = 4
             arms_factory = 1

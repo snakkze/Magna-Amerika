@@ -1,0 +1,20 @@
+state={
+    id=410
+    name="STATE_410"
+
+    history={
+        buildings = {
+            infrastructure = 2
+            industrial_complex = 1
+        }
+        owner = FRA
+        add_core_of = FRA
+    }
+    provinces={
+        10317 10319 10320
+    }
+    manpower=5819
+    state_category = small_island
+    buildings_max_level_factor=1.000
+    local_supplies=0.000
+}

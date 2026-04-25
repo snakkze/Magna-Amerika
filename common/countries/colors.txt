@@ -5,6 +5,10 @@ USA = {
 	color = rgb { 20 133 237 }
 	color_ui = rgb { 87 160 255 }
 }
+FRA = {
+	color = rgb { 57 113 228 }
+	color_ui = rgb { 74 147 255 }
+}
 PUE = {
 	color = rgb { 40 153 255 }
 	color_ui = rgb { 87 160 255 }
